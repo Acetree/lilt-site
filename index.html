@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>翩翩 · Lilt — 习舞扒舞与身韵精修助手</title>
+  <style>
+    :root {
+      --bg: #0c1216;
+      --card: #131d23;
+      --border: rgba(91, 164, 181, 0.2);
+      --text: #eef3f4;
+      --muted: #9ab0b8;
+      --teal: #3fa796;
+      --gold: #e0a94b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", sans-serif;
+      background: radial-gradient(circle at 20% 0%, #18252d 0%, var(--bg) 65%);
+      color: var(--text);
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 56px 24px 80px; }
+    .hero { display: flex; align-items: center; gap: 18px; margin-bottom: 24px; }
+    .logo {
+      width: 64px; height: 64px; border-radius: 16px;
+      background: linear-gradient(135deg, #18252d, #0c1216);
+      border: 1px solid var(--border);
+      display: grid; place-items: center; flex-shrink: 0;
+    }
+    h1 { font-size: 28px; margin: 0; letter-spacing: 0.02em; }
+    .sub { color: var(--teal); font-weight: 500; margin-left: 8px; font-size: 20px; }
+    .tagline { color: var(--muted); font-size: 16px; margin: 4px 0 0; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px 28px;
+      margin-top: 22px;
+    }
+    h2 { font-size: 18px; margin: 0 0 12px; color: var(--gold); }
+    ul { margin: 0; padding-left: 20px; color: var(--text); }
+    li { margin-bottom: 8px; }
+    a { color: var(--teal); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .footer { margin-top: 40px; font-size: 13px; color: var(--muted); display: flex; gap: 20px; flex-wrap: wrap; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <div class="logo">
+        <svg width="42" height="42" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="r1" x1="0" y1="1" x2="1" y2="0">
+              <stop offset="0%" stop-color="#5BA4B5" />
+              <stop offset="55%" stop-color="#3FA796" />
+              <stop offset="100%" stop-color="#E0A94B" />
+            </linearGradient>
+            <linearGradient id="r2" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#E0A94B" stop-opacity="0.88" />
+              <stop offset="100%" stop-color="#3FA796" stop-opacity="0.24" />
+            </linearGradient>
+          </defs>
+          <path d="M54 184 C38 136, 96 76, 152 98 C198 116, 206 170, 158 190 C124 204, 90 180, 108 146" fill="none" stroke="url(#r2)" stroke-width="15" stroke-linecap="round"/>
+          <path d="M64 198 C42 148, 84 82, 146 72 C194 64, 208 110, 170 138 C130 166, 82 146, 94 106 C102 80, 136 66, 170 59" fill="none" stroke="url(#r1)" stroke-width="21" stroke-linecap="round"/>
+          <circle cx="198" cy="52" r="11" fill="#E0A94B" />
+        </svg>
+      </div>
+      <div>
+        <h1>翩翩<span class="sub">Lilt</span></h1>
+        <p class="tagline">专为中国舞、古典舞与现代舞练习者打造的扒舞抠动作助手</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>核心功能</h2>
+      <ul>
+        <li><strong>A-B 舞段循环与无级变速镜像</strong>：一键镜面翻转、0.25x–1.5x 变速、逐帧精抠与舞段命名保存。</li>
+        <li><strong>空间动作批注与语音提点</strong>：在视频画面任意点位打上呼吸、眼神、手位、发力批注，播放到点自动柔和语音朗读提醒。</li>
+        <li><strong>智能测速与中文八拍喊拍</strong>：自动识别音乐 BPM 节拍并支持柔和中文「一～八」人声数拍，辅助卡准重拍与气口。</li>
+        <li><strong>双视频并排对照 &amp; 实景跟跳</strong>：老师原片与多机位/自录跟跳同屏对齐播放，前置摄像头实时镜面对照。</li>
+        <li><strong>舞影月历与 iCloud 无感同步</strong>：全部视频、批注与练舞打卡记录仅存于你的设备本地或个人 iCloud 云盘，iPhone 与 iPad 自动互通。</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>技术支持与反馈（Support）</h2>
+      <p style="margin:0 0 10px;">如在使用过程中遇到任何问题、建议或功能反馈，欢迎随时通过以下方式联系开发者：</p>
+      <ul>
+        <li>支持邮箱：<a href="mailto:zhangshu404@qq.com">zhangshu404@qq.com</a></li>
+        <li>问题反馈：<a href="https://github.com/Acetree/lilt-site/issues" target="_blank" rel="noopener">GitHub Issues 在线反馈</a></li>
+      </ul>
+    </div>
+
+    <div class="footer">
+      <span>© 2026 Shu Zhang. All rights reserved.</span>
+      <a href="./privacy.html">隐私政策（Privacy Policy）</a>
+    </div>
+  </div>
+</body>
+</html>
