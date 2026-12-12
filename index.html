@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>翩翩 · Lilt — 习舞扒舞与身韵精修助手</title>
+  <title>Lilt · 翩翩 — Dance Practice &amp; Choreography Studio</title>
   <style>
     :root {
       --bg: #0c1216;
@@ -23,7 +23,12 @@
       line-height: 1.7;
       min-height: 100vh;
     }
-    .wrap { max-width: 760px; margin: 0 auto; padding: 56px 24px 80px; }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 48px 24px 80px; }
+    .topbar { display: flex; justify-content: flex-end; margin-bottom: 18px; }
+    .lang-btn {
+      background: var(--card); border: 1px solid var(--border); color: var(--text);
+      border-radius: 999px; padding: 6px 14px; font-size: 13px; cursor: pointer;
+    }
     .hero { display: flex; align-items: center; gap: 18px; margin-bottom: 24px; }
     .logo {
       width: 64px; height: 64px; border-radius: 16px;
@@ -47,10 +52,16 @@
     a { color: var(--teal); text-decoration: none; }
     a:hover { text-decoration: underline; }
     .footer { margin-top: 40px; font-size: 13px; color: var(--muted); display: flex; gap: 20px; flex-wrap: wrap; }
+    [data-lang="zh"] .en-only { display: none; }
+    [data-lang="en"] .zh-only { display: none; }
   </style>
 </head>
-<body>
+<body data-lang="en">
   <div class="wrap">
+    <div class="topbar">
+      <button class="lang-btn" type="button" onclick="toggleLang()">中文 / English</button>
+    </div>
+
     <div class="hero">
       <div class="logo">
         <svg width="42" height="42" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
@@ -71,35 +82,55 @@
         </svg>
       </div>
       <div>
-        <h1>翩翩<span class="sub">Lilt</span></h1>
-        <p class="tagline">专为中国舞、古典舞与现代舞练习者打造的扒舞抠动作助手</p>
+        <h1 class="zh-only">翩翩<span class="sub">Lilt</span></h1>
+        <h1 class="en-only">Lilt<span class="sub">翩翩</span></h1>
+        <p class="tagline zh-only">专为舞者打造的扒舞、慢放循环与动作精修工作室</p>
+        <p class="tagline en-only">Precision Dance Practice &amp; Choreography Breakdown Studio for iPhone &amp; iPad</p>
       </div>
     </div>
 
-    <div class="card">
+    <div class="card zh-only">
       <h2>核心功能</h2>
       <ul>
-        <li><strong>A-B 舞段循环与无级变速镜像</strong>：一键镜面翻转、0.25x–1.5x 变速、逐帧精抠与舞段命名保存。</li>
+        <li><strong>A-B 舞段循环与无级变速镜像</strong>：一键镜面翻转、0.25x–1.5x 不变调变速、逐帧精抠与舞段命名保存。</li>
         <li><strong>空间动作批注与语音提点</strong>：在视频画面任意点位打上呼吸、眼神、手位、发力批注，播放到点自动柔和语音朗读提醒。</li>
-        <li><strong>智能测速与中文八拍喊拍</strong>：自动识别音乐 BPM 节拍并支持柔和中文「一～八」人声数拍，辅助卡准重拍与气口。</li>
+        <li><strong>智能测速与中英八拍喊拍</strong>：自动识别音乐 BPM 节拍，支持柔和中文「一～八」与英文「1～8」人声数拍。</li>
         <li><strong>双视频并排对照 &amp; 实景跟跳</strong>：老师原片与多机位/自录跟跳同屏对齐播放，前置摄像头实时镜面对照。</li>
-        <li><strong>舞影月历与 iCloud 无感同步</strong>：全部视频、批注与练舞打卡记录仅存于你的设备本地或个人 iCloud 云盘，iPhone 与 iPad 自动互通。</li>
+        <li><strong>舞影月历与 iCloud 无感同步</strong>：全部视频、批注与练舞打卡记录仅存于设备本地或个人 iCloud 云盘，iPhone 与 iPad 自动互通。</li>
+      </ul>
+    </div>
+
+    <div class="card en-only">
+      <h2>Key Features</h2>
+      <ul>
+        <li><strong>A-B Section Loops, Mirror &amp; Pitch-Preserved Speed</strong>: Instant horizontal mirror, 0.25x–1.5x speed control, frame-by-frame stepping, and named choreography sections.</li>
+        <li><strong>Spatial On-Video Pins with Spoken Voice Cues</strong>: Place notes directly on hands, gaze, or footwork — Lilt automatically speaks your cues right before the beat.</li>
+        <li><strong>Auto BPM Detection &amp; 1–8 Voice Counting</strong>: Detect music tempo automatically or tap along, with soft natural 1–8 voice counting at any playback speed.</li>
+        <li><strong>Side-by-Side Dual Video Compare &amp; Live Camera Mirror</strong>: Align studio practice, stage fancams, or your own recorded takes frame-for-frame.</li>
+        <li><strong>100% Private iCloud Sync</strong>: No accounts, no subscriptions, no servers. Your videos, pins, and practice calendar sync privately across iPhone and iPad via iCloud Drive.</li>
       </ul>
     </div>
 
     <div class="card">
-      <h2>技术支持与反馈（Support）</h2>
-      <p style="margin:0 0 10px;">如在使用过程中遇到任何问题、建议或功能反馈，欢迎随时通过以下方式联系开发者：</p>
+      <h2 class="zh-only">技术支持与反馈（Support）</h2>
+      <h2 class="en-only">Support &amp; Contact</h2>
+      <p class="zh-only" style="margin:0 0 10px;">如在使用过程中遇到任何问题、建议或功能反馈，欢迎随时联系开发者：</p>
+      <p class="en-only" style="margin:0 0 10px;">Questions, bug reports, or feature requests? Reach out anytime:</p>
       <ul>
-        <li>支持邮箱：<a href="mailto:zhangshu404@qq.com">zhangshu404@qq.com</a></li>
-        <li>问题反馈：<a href="https://github.com/Acetree/lilt-site/issues" target="_blank" rel="noopener">GitHub Issues 在线反馈</a></li>
+        <li>Email: <a href="mailto:zhangshu404@qq.com">zhangshu404@qq.com</a></li>
+        <li>GitHub Issues: <a href="https://github.com/Acetree/lilt-site/issues" target="_blank" rel="noopener">github.com/Acetree/lilt-site/issues</a></li>
       </ul>
     </div>
 
     <div class="footer">
       <span>© 2026 Shu Zhang. All rights reserved.</span>
-      <a href="./privacy.html">隐私政策（Privacy Policy）</a>
+      <a href="./privacy.html">Privacy Policy / 隐私政策</a>
     </div>
   </div>
+  <script>
+    function applyLang(l) { document.body.setAttribute('data-lang', l); document.documentElement.lang = l === 'zh' ? 'zh-CN' : 'en'; }
+    function toggleLang() { applyLang(document.body.getAttribute('data-lang') === 'zh' ? 'en' : 'zh'); }
+    if ((navigator.language || '').toLowerCase().startsWith('zh')) applyLang('zh');
+  </script>
 </body>
 </html>
